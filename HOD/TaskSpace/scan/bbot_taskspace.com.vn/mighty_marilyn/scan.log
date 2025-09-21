@@ -1,0 +1,300 @@
+2025-07-04 17:30:27,756 [HUGESUCCESS] bbot.scanner logger.py:151 Starting scan mighty_marilyn
+2025-07-04 17:30:28,466 [INFO] bbot.modules.dnsbrute base.py:1462 Brute-forcing 4,989 subdomains for taskspace.com.vn (source: taskspace.com.vn)
+2025-07-04 17:30:35,431 [INFO] bbot.modules.anubisdb base.py:1462 Error parsing results for query "taskspace.com.vn" (status code 301)
+2025-07-04 17:30:42,785 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) asn(208:1:0), httpx(26:1:0), bucket_digitalocean(14:1:0), dnscommonsrv(14:1:0), leakix(14:1:0), pgp(14:1:0), rapiddns(14:1:0), wayback(14:1:0), sslcert(0:13:0), dnsresolve(0:8:0), bucket_amazon(7:1:0), bucket_azure(7:1:0), bucket_firebase(7:1:0), dnscaa(7:1:0), baddns(0:2:0), ffuf(1:1:0), git(1:1:0), gowitness(1:1:0), iis_shortnames(0:2:0), paramminer_cookies(0:2:0), paramminer_getparams(0:2:0), paramminer_headers(0:2:0), robots(1:1:0), trufflehog(1:1:0), baddns_direct(0:1:0), baddns_zone(0:1:0)
+2025-07-04 17:30:42,785 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: OPEN_TCP_PORT: 14, DNS_NAME: 8, ASN: 4, TECHNOLOGY: 4, IP_ADDRESS: 2, URL: 2, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:30:42,785 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1,499 processed in the past 15 seconds)
+2025-07-04 17:30:54,884 [INFO] bbot.modules.leakix base.py:1462 Error parsing results for query "taskspace.com.vn" (status code 401)
+2025-07-04 17:30:57,787 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) httpx(6:14:0), dnscommonsrv(16:1:0), pgp(16:1:0), rapiddns(16:1:0), bucket_azure(9:1:0), bucket_firebase(9:1:0), bucket_digitalocean(3:1:0), ffuf(2:1:0), baddns(0:2:0), gowitness(1:1:0), paramminer_cookies(0:2:0), paramminer_getparams(0:2:0), paramminer_headers(0:2:0), dnsresolve(0:1:0), baddns_direct(0:1:0), iis_shortnames(0:1:0)
+2025-07-04 17:30:57,787 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: OPEN_TCP_PORT: 15, DNS_NAME: 8, ASN: 8, IP_ADDRESS: 7, TECHNOLOGY: 7, URL: 3, SCAN: 1, ORG_STUB: 1, WEBSCREENSHOT: 1
+2025-07-04 17:30:57,787 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (277 processed in the past 15 seconds)
+2025-07-04 17:31:13,245 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) httpx(89:8:0), rapiddns(54:1:0), gowitness(1:19:0), ffuf(18:1:0), trufflehog(17:1:0), paramminer_cookies(1:12:0), paramminer_getparams(1:12:0), paramminer_headers(0:11:0), baddns_direct(1:7:0), iis_shortnames(1:7:0), robots(4:1:0), excavate(0:3:2), git(2:1:0), dnsresolve(0:2:0), speculate(2:0:0), baddns(0:1:0), code_repository(1:0:0), filedownload(1:0:0), ntlm(1:0:0), oauth(1:0:0), social(1:0:0), csv(1:0:0), json(1:0:0), stdout(1:0:0), txt(1:0:0)
+2025-07-04 17:31:13,245 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: OPEN_TCP_PORT: 26, TECHNOLOGY: 23, URL: 19, DNS_NAME: 10, ASN: 8, IP_ADDRESS: 7, SOCIAL: 5, CODE_REPOSITORY: 4, WEBSCREENSHOT: 3, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:31:13,245 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1,852 processed in the past 15 seconds)
+2025-07-04 17:31:27,876 [ERROR] bbot.scanner scanner.py:1334 Error in excavate.handle_event((HTTP_RESPONSE("{'url': 'http://api.taskspace.com.vn/swagger/swagger-ui-bundle.js', 'timestamp':...", module=httpx, tags={'in-scope', 'extension-js', 'ip-104-21-16-1', 'endpoint', 'spider-danger', 'cdn-ip', 'cdn-cloudflare', 'status-200', 'affiliate'}), {})): /home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py:394:extract(): 'NoneType' object has no attribute 'items'
+2025-07-04 17:31:29,727 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) rapiddns(56:1:0), httpx(24:12:0), trufflehog(29:1:0), gowitness(10:19:0), paramminer_cookies(15:12:0), paramminer_getparams(15:12:0), paramminer_headers(13:12:0), ffuf(23:1:0), excavate(0:1:19), baddns_direct(3:8:0), dnsresolve(1:1:0), wappalyzer(0:2:0), baddns(0:1:0), badsecrets(0:1:0), iis_shortnames(0:1:0)
+2025-07-04 17:31:29,727 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: OPEN_TCP_PORT: 26, URL: 25, TECHNOLOGY: 25, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, WEBSCREENSHOT: 3, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:31:29,727 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (537 processed in the past 15 seconds)
+2025-07-04 17:31:44,729 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(22:12:0), paramminer_getparams(22:12:0), trufflehog(30:1:0), ffuf(23:1:0), paramminer_headers(10:12:0), baddns_direct(6:8:0), gowitness(0:3:0), httpx(1:1:0), iis_shortnames(0:2:0), dnsresolve(0:1:0)
+2025-07-04 17:31:44,729 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: TECHNOLOGY: 31, WEBSCREENSHOT: 30, URL: 28, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:31:44,729 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1,172 processed in the past 15 seconds)
+2025-07-04 17:31:45,342 [ERROR] bbot.scanner scanner.py:1334 Error in excavate.handle_event((HTTP_RESPONSE("{'url': 'https://api.taskspace.com.vn/swagger/swagger-ui-bundle.js', 'timestamp'...", module=httpx, tags={'in-scope', 'extension-js', 'endpoint', 'spider-danger', 'ip-104-21-32-1', 'cdn-ip', 'cdn-cloudflare', 'status-200', 'affiliate'}), {})): /home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py:394:extract(): 'NoneType' object has no attribute 'items'
+2025-07-04 17:31:59,730 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(24:12:0), paramminer_getparams(24:12:0), trufflehog(25:1:0), ffuf(24:1:0), paramminer_headers(8:12:0), baddns_direct(7:8:0), gowitness(0:1:0)
+2025-07-04 17:31:59,731 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: TECHNOLOGY: 31, WEBSCREENSHOT: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:31:59,731 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (74 processed in the past 15 seconds)
+2025-07-04 17:32:14,731 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(24:12:0), paramminer_getparams(24:12:0), ffuf(24:1:0), paramminer_headers(5:12:0), trufflehog(16:1:0), baddns_direct(7:8:0)
+2025-07-04 17:32:14,731 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:32:14,732 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (17 processed in the past 15 seconds)
+2025-07-04 17:32:29,733 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(24:12:0), paramminer_getparams(24:12:0), ffuf(21:1:0), baddns_direct(7:8:0), paramminer_headers(2:12:0), trufflehog(6:1:0)
+2025-07-04 17:32:29,733 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:32:29,733 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (12 processed in the past 15 seconds)
+2025-07-04 17:32:44,734 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(24:12:0), paramminer_getparams(24:12:0), ffuf(21:1:0), baddns_direct(7:8:0), paramminer_headers(0:7:0)
+2025-07-04 17:32:44,734 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:32:44,734 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (7 processed in the past 15 seconds)
+2025-07-04 17:32:59,735 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(24:12:0), paramminer_getparams(24:12:0), ffuf(21:1:0), baddns_direct(5:8:0), paramminer_headers(0:1:0)
+2025-07-04 17:32:59,735 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:32:59,735 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:33:14,738 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(24:12:0), paramminer_getparams(24:12:0), ffuf(19:1:0), baddns_direct(0:4:0)
+2025-07-04 17:33:14,738 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:33:14,738 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (5 processed in the past 15 seconds)
+2025-07-04 17:33:29,739 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_getparams(24:12:0), paramminer_cookies(23:12:0), ffuf(15:1:0), baddns_direct(0:3:0)
+2025-07-04 17:33:29,740 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:33:29,740 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (3 processed in the past 15 seconds)
+2025-07-04 17:33:44,741 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(23:12:0), paramminer_getparams(23:12:0), ffuf(13:1:0), baddns_direct(0:3:0)
+2025-07-04 17:33:44,742 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:33:44,742 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (2 processed in the past 15 seconds)
+2025-07-04 17:33:59,743 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(22:12:0), paramminer_getparams(21:12:0), ffuf(12:1:0), baddns_direct(0:3:0)
+2025-07-04 17:33:59,743 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:33:59,743 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (4 processed in the past 15 seconds)
+2025-07-04 17:34:14,745 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(21:12:0), paramminer_getparams(21:12:0), ffuf(12:1:0), baddns_direct(0:3:0)
+2025-07-04 17:34:14,745 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:34:14,745 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:34:29,747 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_getparams(11:12:0), paramminer_cookies(10:12:0), ffuf(12:1:0), baddns_direct(0:3:0)
+2025-07-04 17:34:29,747 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:34:29,747 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (21 processed in the past 15 seconds)
+2025-07-04 17:34:44,748 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(12:1:0), baddns_direct(0:3:0)
+2025-07-04 17:34:44,748 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:34:44,748 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (4 processed in the past 15 seconds)
+2025-07-04 17:34:59,750 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(12:1:0), baddns_direct(0:3:0)
+2025-07-04 17:34:59,750 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:34:59,750 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:35:14,756 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(12:1:0)
+2025-07-04 17:35:14,756 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:35:14,756 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:35:29,758 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(12:1:0)
+2025-07-04 17:35:29,758 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:35:29,758 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:35:44,760 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(10:1:0)
+2025-07-04 17:35:44,760 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:35:44,760 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:35:59,762 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(10:1:0)
+2025-07-04 17:35:59,762 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:35:59,762 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:36:14,764 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(10:1:0)
+2025-07-04 17:36:14,764 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:36:14,764 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:36:29,765 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(9:1:0)
+2025-07-04 17:36:29,765 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:36:29,765 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:36:44,766 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(9:1:0)
+2025-07-04 17:36:44,766 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:36:44,766 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:36:59,767 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(9:1:0)
+2025-07-04 17:36:59,767 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:36:59,767 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:37:14,770 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(8:1:0)
+2025-07-04 17:37:14,770 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:37:14,770 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:37:29,778 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(10:12:0), paramminer_getparams(7:12:0), ffuf(8:1:0)
+2025-07-04 17:37:29,778 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:37:29,778 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:37:44,779 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(8:12:0), paramminer_getparams(7:12:0), ffuf(7:1:0)
+2025-07-04 17:37:44,779 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:37:44,779 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (3 processed in the past 15 seconds)
+2025-07-04 17:37:59,782 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(8:12:0), paramminer_getparams(5:12:0), ffuf(7:1:0)
+2025-07-04 17:37:59,782 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:37:59,782 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (2 processed in the past 15 seconds)
+2025-07-04 17:38:14,783 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(8:12:0), paramminer_getparams(5:12:0), ffuf(7:1:0)
+2025-07-04 17:38:14,783 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:38:14,783 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:38:29,785 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(7:12:0), paramminer_getparams(5:12:0), ffuf(5:1:0)
+2025-07-04 17:38:29,785 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:38:29,785 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (3 processed in the past 15 seconds)
+2025-07-04 17:38:31,259 [HUGEINFO] bbot.cli logger.py:151 Setting log level to VERBOSE
+2025-07-04 17:38:31,259 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(7:12:0), paramminer_getparams(5:12:0), ffuf(5:1:0)
+2025-07-04 17:38:31,259 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:38:31,259 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (3 processed in the past 15 seconds)
+2025-07-04 17:38:43,299 [HUGEVERBOSE] bbot.core.helpers.command logger.py:151 run: /home/nquangit/.bbot/tools/ffuf -noninteractive -s -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97 -json -w /home/nquangit/.bbot/temp/7ry87mzw2vh9qf1jguu1 -u http://taskspace.com.vn:443/FUZZ/ -fc 400 -fs 655 -fmode and
+2025-07-04 17:38:44,786 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(7:12:0), paramminer_getparams(5:12:0), ffuf(5:1:0)
+2025-07-04 17:38:44,786 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:38:44,787 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:38:59,788 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(5:12:0), paramminer_getparams(4:12:0), ffuf(5:1:0)
+2025-07-04 17:38:59,788 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:38:59,788 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (3 processed in the past 15 seconds)
+2025-07-04 17:39:12,069 [HUGEVERBOSE] bbot.core.helpers.command logger.py:151 run: /home/nquangit/.bbot/tools/ffuf -noninteractive -s -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97 -json -w /home/nquangit/.bbot/temp/qji6k76ice5z6gx64ig0 -u http://api.taskspace.com.vn/FUZZ -mc all
+2025-07-04 17:39:13,086 [HUGEVERBOSE] bbot.core.helpers.command logger.py:151 run: /home/nquangit/.bbot/tools/ffuf -noninteractive -s -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97 -json -w /home/nquangit/.bbot/temp/f7gww5v1qz9h4kpx3wze -u http://api.taskspace.com.vn/FUZZ -mc all
+2025-07-04 17:39:14,203 [HUGEVERBOSE] bbot.core.helpers.command logger.py:151 run: /home/nquangit/.bbot/tools/ffuf -noninteractive -s -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97 -json -w /home/nquangit/.bbot/temp/7ry87mzw2vh9qf1jguu1 -u http://api.taskspace.com.vn/FUZZ -fc 405 -fs 0 -fmode and
+2025-07-04 17:39:14,789 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(5:12:0), paramminer_getparams(2:12:0), ffuf(3:1:0)
+2025-07-04 17:39:14,790 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:39:14,790 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (3 processed in the past 15 seconds)
+2025-07-04 17:39:29,791 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(5:12:0), paramminer_getparams(2:12:0), ffuf(3:1:0)
+2025-07-04 17:39:29,791 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:39:29,791 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:39:35,798 [HUGEVERBOSE] bbot.core.helpers.command logger.py:151 run: /home/nquangit/.bbot/tools/ffuf -noninteractive -s -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97 -json -w /home/nquangit/.bbot/temp/7ry87mzw2vh9qf1jguu1 -u http://api.taskspace.com.vn/FUZZ/ -fc 405 -fs 0 -fmode and
+2025-07-04 17:39:44,793 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(4:12:0), paramminer_getparams(1:12:0), ffuf(3:1:0)
+2025-07-04 17:39:44,793 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:39:44,793 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (2 processed in the past 15 seconds)
+2025-07-04 17:39:59,794 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(4:12:0), paramminer_getparams(0:12:0), ffuf(3:1:0)
+2025-07-04 17:39:59,794 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:39:59,794 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:40:14,795 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(4:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:40:14,795 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:40:14,795 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:40:29,797 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(4:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:40:29,797 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:40:29,797 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:40:44,798 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:40:44,798 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:40:44,798 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (2 processed in the past 15 seconds)
+2025-07-04 17:40:59,800 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:40:59,800 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:40:59,800 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:41:14,802 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:41:14,802 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:41:14,802 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:41:29,805 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:41:29,805 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:41:29,805 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:41:44,807 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:41:44,807 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:41:44,807 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:41:59,808 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:12:0)
+2025-07-04 17:41:59,808 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:41:59,808 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:42:14,810 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:11:0)
+2025-07-04 17:42:14,810 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:42:14,810 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:42:29,811 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:11:0)
+2025-07-04 17:42:29,811 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:42:29,811 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:42:44,812 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(2:12:0), paramminer_getparams(0:11:0)
+2025-07-04 17:42:44,812 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:42:44,813 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:42:59,814 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(1:12:0), paramminer_getparams(0:11:0)
+2025-07-04 17:42:59,814 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:42:59,814 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:43:14,815 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(1:12:0), paramminer_getparams(0:10:0)
+2025-07-04 17:43:14,816 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:43:14,816 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:43:29,817 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(1:12:0), paramminer_getparams(0:10:0)
+2025-07-04 17:43:29,817 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:43:29,817 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:43:44,818 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(1:12:0), paramminer_getparams(0:10:0)
+2025-07-04 17:43:44,819 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:43:44,819 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:43:59,820 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:11:0), paramminer_getparams(0:10:0)
+2025-07-04 17:43:59,820 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:43:59,821 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (1 processed in the past 15 seconds)
+2025-07-04 17:44:14,822 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:11:0), paramminer_getparams(0:9:0)
+2025-07-04 17:44:14,822 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:44:14,822 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:44:29,823 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:11:0), paramminer_getparams(0:9:0)
+2025-07-04 17:44:29,823 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:44:29,823 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:44:44,824 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:11:0), paramminer_getparams(0:8:0)
+2025-07-04 17:44:44,824 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:44:44,825 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:44:59,827 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:11:0), paramminer_getparams(0:8:0)
+2025-07-04 17:44:59,827 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:44:59,827 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:45:14,830 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:11:0), paramminer_getparams(0:8:0)
+2025-07-04 17:45:14,830 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:45:14,830 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:45:29,832 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:7:0)
+2025-07-04 17:45:29,832 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:45:29,832 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:45:44,833 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:45:44,833 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:45:44,833 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:45:59,835 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:45:59,835 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:45:59,835 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:46:14,837 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:46:14,837 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:46:14,837 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:46:29,840 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:46:29,840 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:46:29,840 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:46:44,841 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:46:44,841 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:46:44,842 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:46:59,843 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:46:59,843 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:46:59,843 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:47:14,845 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:47:14,845 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:47:14,845 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:47:29,852 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:47:29,852 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:47:29,852 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:47:44,854 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:8:0), paramminer_getparams(0:5:0)
+2025-07-04 17:47:44,854 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:47:44,854 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:47:59,855 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:7:0), paramminer_getparams(0:5:0)
+2025-07-04 17:47:59,855 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:47:59,855 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:48:14,856 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:6:0), paramminer_getparams(0:5:0)
+2025-07-04 17:48:14,856 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:48:14,856 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:48:29,859 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:6:0), paramminer_getparams(0:5:0)
+2025-07-04 17:48:29,859 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:48:29,859 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:48:44,860 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:5:0), paramminer_getparams(0:5:0)
+2025-07-04 17:48:44,860 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:48:44,860 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:48:59,862 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_getparams(0:5:0), paramminer_cookies(0:3:0)
+2025-07-04 17:48:59,862 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:48:59,863 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:49:14,865 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_getparams(0:5:0), paramminer_cookies(0:2:0)
+2025-07-04 17:49:14,865 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:49:14,865 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:49:29,866 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_getparams(0:4:0), paramminer_cookies(0:2:0)
+2025-07-04 17:49:29,866 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:49:29,866 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:49:44,868 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:2:0), paramminer_getparams(0:1:0)
+2025-07-04 17:49:44,868 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:49:44,868 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:49:59,869 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:2:0)
+2025-07-04 17:49:59,869 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:49:59,869 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:50:14,870 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:2:0)
+2025-07-04 17:50:14,870 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:50:14,870 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:50:29,871 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:1:0)
+2025-07-04 17:50:29,871 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:50:29,871 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:50:44,873 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Modules running (incoming:processing:outgoing) paramminer_cookies(0:1:0)
+2025-07-04 17:50:44,873 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: Events produced so far: WEBSCREENSHOT: 32, TECHNOLOGY: 31, URL: 29, OPEN_TCP_PORT: 26, DNS_NAME: 10, ASN: 8, SOCIAL: 8, IP_ADDRESS: 7, CODE_REPOSITORY: 7, SCAN: 1, ORG_STUB: 1
+2025-07-04 17:50:44,873 [INFO] bbot.scanner scanner.py:1175 mighty_marilyn: No events in queue (0 processed in the past 15 seconds)
+2025-07-04 17:50:45,153 [INFO] bbot.scanner scanner.py:777 Finishing scan
+2025-07-04 17:50:45,158 [VERBOSE] bbot.scanner logger.py:151 Completed finish()
+2025-07-04 17:50:45,161 [VERBOSE] bbot.modules.dnsbrute_mutations logger.py:151 taskspace.com.vn has 1 subdomains
+2025-07-04 17:50:45,166 [INFO] bbot.modules.dnsbrute_mutations base.py:1462 Trying 748 mutations against taskspace.com.vn (1/1)
+2025-07-04 17:50:45,167 [HUGEVERBOSE] bbot.core.helpers.command logger.py:151 run: /home/nquangit/.bbot/tools/massdns -r /home/nquangit/.bbot/temp/cx9t2n4pcdzc7dhmhjkt -s 1000 -t A -o J -q
+2025-07-04 17:50:46,804 [VERBOSE] bbot.modules.dnsbrute_mutations logger.py:151 Skipping 0 mutations against taskspace.com.vn because there are less than 10
+2025-07-04 17:50:46,877 [VERBOSE] bbot.scanner logger.py:151 Completed final finish()
+2025-07-04 17:50:47,027 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,027 [INFO] bbot.modules.asn base.py:1462 | ASN     | Subnet              | Host Count   | Name          | Description      | Country   |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +=========+=====================+==============+===============+==================+===========+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 2606:4700:3030::/48 | 15           | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 104.21.96.0/19      | 5            | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 104.21.96.0/20      | 3            | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 104.21.16.0/20      | 3            | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 104.21.80.0/20      | 3            | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 104.21.48.0/20      | 3            | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 104.21.64.0/20      | 3            | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 | AS13335 | 104.21.32.0/20      | 3            | CLOUDFLARENET | Cloudflare, Inc. | US        |
+2025-07-04 17:50:47,028 [INFO] bbot.modules.asn base.py:1462 +---------+---------------------+--------------+---------------+------------------+-----------+
+2025-07-04 17:50:47,031 [VERBOSE] bbot.modules.asn logger.py:151 Wrote asns to /mnt/d/Uni/SEMESTER_7_SUMMER_2025/HOD/TaskSpace/scan/bbot_taskspace.com.vn/mighty_marilyn/asns-table-20250704_1750_47.txt
+2025-07-04 17:50:47,032 [SUCCESS] bbot.modules.gowitness logger.py:151 32 web screenshots captured. To view:
+2025-07-04 17:50:47,032 [SUCCESS] bbot.modules.gowitness logger.py:151     - Start gowitness
+2025-07-04 17:50:47,032 [SUCCESS] bbot.modules.gowitness logger.py:151         - cd /mnt/d/Uni/SEMESTER_7_SUMMER_2025/HOD/TaskSpace/scan/bbot_taskspace.com.vn/mighty_marilyn/gowitness && ./gowitness server
+2025-07-04 17:50:47,032 [SUCCESS] bbot.modules.gowitness logger.py:151     - Browse to http://localhost:7171
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 +----------------------+-------------------------------------+------------------------------------------+
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 | Module               | Produced                            | Consumed                                 |
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 +======================+=====================================+==========================================+
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 | gowitness            | 39 (7 TECHNOLOGY, 32 WEBSCREENSHOT) | 35 (8 SOCIAL, 27 URL)                    |
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 +----------------------+-------------------------------------+------------------------------------------+
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 | httpx                | 29 (29 URL)                         | 45 (14 OPEN_TCP_PORT, 31 URL_UNVERIFIED) |
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 +----------------------+-------------------------------------+------------------------------------------+
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 | wappalyzer           | 23 (23 TECHNOLOGY)                  | 42 (42 HTTP_RESPONSE)                    |
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 +----------------------+-------------------------------------+------------------------------------------+
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 | speculate            | 16 (1 DNS_NAME, 14 OPEN_TCP_PORT, 1 | 187 (27 DNS_NAME, 1 DNS_NAME_UNRESOLVED, |
+2025-07-04 17:50:47,036 [INFO] bbot.modules.aggregate base.py:1462 |                      | ORG_STUB)                           | 42 HTTP_RESPONSE, 14 IP_ADDRESS, 29 URL, |

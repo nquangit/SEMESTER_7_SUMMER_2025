@@ -1,0 +1,29 @@
+[waf-detect:cloudflare] [http] [info] https://api.taskspace.com.vn/
+[tls-version] [ssl] [info] api.taskspace.com.vn:443 ["tls10"]
+[weak-cipher-suites:tls-1.0] [ssl] [low] api.taskspace.com.vn:443 ["[tls10 TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA]"]
+[deprecated-tls:tls_1.1] [ssl] [info] api.taskspace.com.vn:443 ["tls11"]
+[tls-version] [ssl] [info] api.taskspace.com.vn:443 ["tls11"]
+[weak-cipher-suites:tls-1.1] [ssl] [low] api.taskspace.com.vn:443 ["[tls11 TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA]"]
+[deprecated-tls:tls_1.0] [ssl] [info] api.taskspace.com.vn:443 ["tls10"]
+[tls-version] [ssl] [info] api.taskspace.com.vn:443 ["tls12"]
+[tls-version] [ssl] [info] api.taskspace.com.vn:443 ["tls13"]
+[prometheus-metrics] [http] [medium] https://api.taskspace.com.vn/metrics
+[fingerprinthub-web-fingerprints:swagger] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[tech-detect:cloudflare] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[tech-detect:cloudflare] [http] [info] https://api.taskspace.com.vn/
+[options-method] [http] [info] https://api.taskspace.com.vn/ ["GET"]
+[http-missing-security-headers:strict-transport-security] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:content-security-policy] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:permissions-policy] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:x-frame-options] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:x-content-type-options] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:referrer-policy] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:clear-site-data] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://api.taskspace.com.vn/swagger/index.html
+[caa-fingerprint] [dns] [info] api.taskspace.com.vn
+[ssl-issuer] [ssl] [info] api.taskspace.com.vn:443 ["Google Trust Services"]
+[ssl-dns-names] [ssl] [info] api.taskspace.com.vn:443 ["taskspace.com.vn","*.taskspace.com.vn"]
+[wildcard-tls] [ssl] [info] api.taskspace.com.vn:443 ["CN: taskspace.com.vn","SAN: [taskspace.com.vn *.taskspace.com.vn]"]

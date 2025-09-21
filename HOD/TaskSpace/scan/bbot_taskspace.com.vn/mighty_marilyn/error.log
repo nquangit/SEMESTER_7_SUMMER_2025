@@ -1,0 +1,251 @@
+2025-07-04 17:30:27,756 [TRACE] bbot.scanner logger.py:151 Ran BBOT v2.4.1 at 2025-07-04 17:30:27.725625, command: /home/nquangit/.local/bin/bbot -t taskspace.com.vn -p kitchen-sink --allow-deadly -o scan/bbot_taskspace.com.vn
+2025-07-04 17:30:27,756 [TRACE] bbot.scanner logger.py:151 Target: {'seeds': ['taskspace.com.vn'], 'whitelist': ['taskspace.com.vn'], 'blacklist': ['REGEX:/.*(sign|log)[_-]?out'], 'strict_scope': False, 'hash': '5ba66bfda4b5c16673cf52481b9fb22da00df825', 'seed_hash': '59a6d834803dcb36e91fb58d2a261d93b5ea9931', 'whitelist_hash': '59a6d834803dcb36e91fb58d2a261d93b5ea9931', 'blacklist_hash': 'b80ae46d4fadcfbf179364d13d0954cc89273be5', 'scope_hash': 'f777180f4828a55d4c44f51ed0658730a9c0d3c2'}
+2025-07-04 17:30:27,756 [TRACE] bbot.scanner logger.py:151 Preset: {'description': 'mighty_marilyn', 'config': {'dns': {'threads': 25, 'brute_threads': 1000}, 'web': {'spider_distance': 1, 'spider_depth': 4, 'spider_links_per_page': 25}, 'modules': {'iis_shortnames': {'detect_only': False}, 'ffuf': {'lines': 1000}, 'gowitness': {'resolution_x': 1440, 'resolution_y': 900, 'output_path': '', 'social': True}, 'baddns': {'enabled_submodules': ['CNAME', 'references', 'MX', 'NS', 'TXT'], 'enable_references': True}}}, 'flags': ['cloud-enum', 'code-enum', 'email-enum', 'iis-shortnames', 'subdomain-enum', 'web-basic', 'web-paramminer', 'web-screenshots'], 'modules': ['baddns', 'baddns_direct', 'baddns_zone', 'ffuf', 'httpx'], 'output_modules': ['emails', 'subdomains']}
+2025-07-04 17:30:29,360 [TRACE] bbot.modules.anubisdb logger.py:151 API response to https://jldc.me/anubis/subdomains/taskspace.com.vn failed with status code 301: 
+2025-07-04 17:30:30,611 [TRACE] bbot.modules.emailformat logger.py:151 API response to https://www.email-format.com/d/taskspace.com.vn/ failed with status code 302: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<link href="/includes/assets/css/bootstrap.min.css" rel="stylesheet" />
+<link href="/includes/assets/css/bootstrap-responsive.min.css" rel="stylesheet" />
+<link href="/includes/assets/css/font-awesome.min.css" rel="stylesheet" />
+
+<link rel="stylesheet" href="/includes/assets/css/ace-fonts.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace.min.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace-responsive.min.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace-skins.min.css" />
+
+<!--[if lte IE 8]>
+  <link rel="stylesheet" href="/includes/assets/css/ace-ie.min.css" />
+<![endif]-->
+
+
+<link href="/includes/css/stylesheet-v2.css" rel="stylesheet" type="text/css" />
+
+
+<link rel="apple-touch-icon-precomposed" sizes="57x57" href="apple-touch-icon-57x57.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicons/apple-touch-icon-114x114.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="/images/favicons/apple-touch-icon-72x72.png" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicons/apple-touch-icon-144x144.png" />
+<link rel="apple-touch-icon-precomposed" sizes="60x60" href="/images/favicons/apple-touch-icon-60x60.png" />
+<link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicons/apple-touch-icon-120x120.png" />
+<link rel="apple-touch-icon-precomposed" sizes="76x76" href="/images/favicons/apple-touch-icon-76x76.png" />
+<link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicons/apple-touch-icon-152x152.png" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-196x196.png" sizes="196x196" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-32x32.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-16x16.png" sizes="16x16" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-128.png" sizes="128x128" />
+<meta name="application-name" content="&nbsp;"/>
+<meta name="msapplication-TileColor" content="#FFFFFF" />
+<meta name="msapplication-TileImage" content="/images/favicons/mstile-144x144.png" />
+<meta name="msapplication-square70x70logo" content="/images/favicons/mstile-70x70.png" />
+<meta name="msapplication-square150x150logo" content="/images/favicons/mstile-150x150.png" />
+<meta name="msapplication-wide310x150logo" content="/images/favicons/mstile-310x150.png" />
+<meta name="msapplication-square310x310logo" content="/images/favicons/mstile-310x310.png" />
+
+
+
+
+
+2025-07-04 17:30:32,518 [TRACE] bbot.modules.leakix logger.py:151 API response to https://leakix.net/api/subdomains/taskspace.com.vn failed with status code 401: "Incorrect API Key"
+2025-07-04 17:30:32,730 [TRACE] bbot.modules.anubisdb logger.py:151 API response to https://jldc.me/anubis/subdomains/taskspace.com.vn failed with status code 301: 
+2025-07-04 17:30:33,391 [TRACE] bbot.modules.asn logger.py:151 Traceback (most recent call last):
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/report/asn.py", line 245, in get_url
+    j = r.json()
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/httpx/_models.py", line 766, in json
+    return jsonlib.loads(self.content, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-07-04 17:30:33,514 [TRACE] bbot.modules.emailformat logger.py:151 API response to https://www.email-format.com/d/taskspace.com.vn/ failed with status code 302: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<link href="/includes/assets/css/bootstrap.min.css" rel="stylesheet" />
+<link href="/includes/assets/css/bootstrap-responsive.min.css" rel="stylesheet" />
+<link href="/includes/assets/css/font-awesome.min.css" rel="stylesheet" />
+
+<link rel="stylesheet" href="/includes/assets/css/ace-fonts.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace.min.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace-responsive.min.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace-skins.min.css" />
+
+<!--[if lte IE 8]>
+  <link rel="stylesheet" href="/includes/assets/css/ace-ie.min.css" />
+<![endif]-->
+
+
+<link href="/includes/css/stylesheet-v2.css" rel="stylesheet" type="text/css" />
+
+
+<link rel="apple-touch-icon-precomposed" sizes="57x57" href="apple-touch-icon-57x57.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicons/apple-touch-icon-114x114.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="/images/favicons/apple-touch-icon-72x72.png" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicons/apple-touch-icon-144x144.png" />
+<link rel="apple-touch-icon-precomposed" sizes="60x60" href="/images/favicons/apple-touch-icon-60x60.png" />
+<link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicons/apple-touch-icon-120x120.png" />
+<link rel="apple-touch-icon-precomposed" sizes="76x76" href="/images/favicons/apple-touch-icon-76x76.png" />
+<link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicons/apple-touch-icon-152x152.png" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-196x196.png" sizes="196x196" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-32x32.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-16x16.png" sizes="16x16" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-128.png" sizes="128x128" />
+<meta name="application-name" content="&nbsp;"/>
+<meta name="msapplication-TileColor" content="#FFFFFF" />
+<meta name="msapplication-TileImage" content="/images/favicons/mstile-144x144.png" />
+<meta name="msapplication-square70x70logo" content="/images/favicons/mstile-70x70.png" />
+<meta name="msapplication-square150x150logo" content="/images/favicons/mstile-150x150.png" />
+<meta name="msapplication-wide310x150logo" content="/images/favicons/mstile-310x150.png" />
+<meta name="msapplication-square310x310logo" content="/images/favicons/mstile-310x310.png" />
+
+
+
+
+
+2025-07-04 17:30:33,861 [TRACE] bbot.modules.emailformat logger.py:151 API response to https://www.email-format.com/d/taskspace.com.vn/ failed with status code 302: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<link href="/includes/assets/css/bootstrap.min.css" rel="stylesheet" />
+<link href="/includes/assets/css/bootstrap-responsive.min.css" rel="stylesheet" />
+<link href="/includes/assets/css/font-awesome.min.css" rel="stylesheet" />
+
+<link rel="stylesheet" href="/includes/assets/css/ace-fonts.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace.min.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace-responsive.min.css" />
+<link rel="stylesheet" href="/includes/assets/css/ace-skins.min.css" />
+
+<!--[if lte IE 8]>
+  <link rel="stylesheet" href="/includes/assets/css/ace-ie.min.css" />
+<![endif]-->
+
+
+<link href="/includes/css/stylesheet-v2.css" rel="stylesheet" type="text/css" />
+
+
+<link rel="apple-touch-icon-precomposed" sizes="57x57" href="apple-touch-icon-57x57.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicons/apple-touch-icon-114x114.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="/images/favicons/apple-touch-icon-72x72.png" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicons/apple-touch-icon-144x144.png" />
+<link rel="apple-touch-icon-precomposed" sizes="60x60" href="/images/favicons/apple-touch-icon-60x60.png" />
+<link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicons/apple-touch-icon-120x120.png" />
+<link rel="apple-touch-icon-precomposed" sizes="76x76" href="/images/favicons/apple-touch-icon-76x76.png" />
+<link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicons/apple-touch-icon-152x152.png" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-196x196.png" sizes="196x196" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-32x32.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-16x16.png" sizes="16x16" />
+<link rel="icon" type="image/png" href="/images/favicons/favicon-128.png" sizes="128x128" />
+<meta name="application-name" content="&nbsp;"/>
+<meta name="msapplication-TileColor" content="#FFFFFF" />
+<meta name="msapplication-TileImage" content="/images/favicons/mstile-144x144.png" />
+<meta name="msapplication-square70x70logo" content="/images/favicons/mstile-70x70.png" />
+<meta name="msapplication-square150x150logo" content="/images/favicons/mstile-150x150.png" />
+<meta name="msapplication-wide310x150logo" content="/images/favicons/mstile-310x150.png" />
+<meta name="msapplication-square310x310logo" content="/images/favicons/mstile-310x310.png" />
+
+
+
+
+
+2025-07-04 17:30:35,431 [TRACE] bbot.modules.anubisdb logger.py:151 API response to https://jldc.me/anubis/subdomains/taskspace.com.vn failed with status code 301: 
+2025-07-04 17:30:35,433 [TRACE] bbot.modules.anubisdb logger.py:151 Traceback (most recent call last):
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/templates/subdomain_enum.py", line 126, in query
+    results = list(await parse_fn(response, query))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/anubisdb.py", line 43, in parse_results
+    json = r.json()
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/httpx/_models.py", line 766, in json
+    return jsonlib.loads(self.content, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-07-04 17:30:35,433 [TRACE] bbot.modules.anubisdb logger.py:151 ''
+2025-07-04 17:30:44,204 [TRACE] bbot.modules.leakix logger.py:151 API response to https://leakix.net/api/subdomains/taskspace.com.vn failed with status code 401: "Incorrect API Key"
+2025-07-04 17:30:49,072 [TRACE] bbot.modules.rapiddns logger.py:151 API response to https://rapiddns.io/subdomain/taskspace.com.vn?full=1#result failed with status code 0: 
+2025-07-04 17:30:54,884 [TRACE] bbot.modules.leakix logger.py:151 API response to https://leakix.net/api/subdomains/taskspace.com.vn failed with status code 401: "Incorrect API Key"
+2025-07-04 17:30:54,885 [TRACE] bbot.modules.leakix logger.py:151 Traceback (most recent call last):
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/templates/subdomain_enum.py", line 126, in query
+    results = list(await parse_fn(response, query))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/leakix.py", line 43, in parse_results
+    subdomain = entry.get("subdomain", "")
+                ^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+
+2025-07-04 17:30:54,885 [TRACE] bbot.modules.leakix logger.py:151 '"Incorrect API Key"'
+2025-07-04 17:31:12,441 [TRACE] bbot.modules.rapiddns logger.py:151 API response to https://rapiddns.io/subdomain/taskspace.com.vn?full=1#result failed with status code 0: 
+2025-07-04 17:31:27,876 [ERROR] bbot.scanner scanner.py:1334 Error in excavate.handle_event((HTTP_RESPONSE("{'url': 'http://api.taskspace.com.vn/swagger/swagger-ui-bundle.js', 'timestamp':...", module=httpx, tags={'in-scope', 'extension-js', 'ip-104-21-16-1', 'endpoint', 'spider-danger', 'cdn-ip', 'cdn-cloudflare', 'status-200', 'affiliate'}), {})): /home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py:394:extract(): 'NoneType' object has no attribute 'items'
+2025-07-04 17:31:27,876 [TRACE] bbot.scanner logger.py:151 Traceback (most recent call last):
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/scanner/scanner.py", line 1307, in _acatch
+    yield
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/base.py", line 1702, in _worker
+    forward_event = await self.handle_event(event, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 1076, in handle_event
+    await self.search(
+    ...<4 lines>...
+    )
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 957, in search
+    await self.yara_preprocess_dict[rule_name](result, event, discovery_context)
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 159, in preprocess
+    await self.process(yara_results, event, yara_rule_settings, discovery_context)
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 498, in process
+    ) in extracted_params:
+         ^^^^^^^^^^^^^^^^
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 394, in extract
+    for parameter_name, original_value in extracted_parameters_dict.items():
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'items'
+
+2025-07-04 17:31:45,342 [ERROR] bbot.scanner scanner.py:1334 Error in excavate.handle_event((HTTP_RESPONSE("{'url': 'https://api.taskspace.com.vn/swagger/swagger-ui-bundle.js', 'timestamp'...", module=httpx, tags={'in-scope', 'extension-js', 'endpoint', 'spider-danger', 'ip-104-21-32-1', 'cdn-ip', 'cdn-cloudflare', 'status-200', 'affiliate'}), {})): /home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py:394:extract(): 'NoneType' object has no attribute 'items'
+2025-07-04 17:31:45,342 [TRACE] bbot.scanner logger.py:151 Traceback (most recent call last):
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/scanner/scanner.py", line 1307, in _acatch
+    yield
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/base.py", line 1702, in _worker
+    forward_event = await self.handle_event(event, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 1076, in handle_event
+    await self.search(
+    ...<4 lines>...
+    )
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 957, in search
+    await self.yara_preprocess_dict[rule_name](result, event, discovery_context)
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 159, in preprocess
+    await self.process(yara_results, event, yara_rule_settings, discovery_context)
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 498, in process
+    ) in extracted_params:
+         ^^^^^^^^^^^^^^^^
+  File "/home/nquangit/.local/share/pipx/venvs/bbot/lib/python3.13/site-packages/bbot/modules/internal/excavate.py", line 394, in extract
+    for parameter_name, original_value in extracted_parameters_dict.items():
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'items'
+
+2025-07-04 17:50:46,801 [TRACE] bbot.modules.dnsbrute_mutations logger.py:151 api.taskspace.com.vn: got closest match among 2 parent events in 0.00s
